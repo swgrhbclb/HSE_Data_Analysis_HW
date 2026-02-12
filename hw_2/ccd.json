@@ -1,0 +1,23 @@
+[
+  {
+    "method": "least_squares",
+    "ron": 13.1098,
+    "ron_err": 0.0606,
+    "gain": 1.9481,
+    "gain_err": 0.0018
+  },
+  {
+    "method": "weighted_least_squares",
+    "ron": 12.7755,
+    "ron_err": 0.0296,
+    "gain": 1.9417,
+    "gain_err": 0.0025
+  },
+  {
+    "method": "bootstrap",
+    "ron": 13.1115,
+    "ron_err": 0.1054,
+    "gain": 1.9481,
+    "gain_err": 0.0018
+  }
+]
